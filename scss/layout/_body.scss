@@ -1,0 +1,9 @@
+@use "../abstracts/mixins" as mix;
+@use "../abstracts/variables" as var;
+
+body {
+
+    background-color: var.$color-warning-700;
+
+
+}
